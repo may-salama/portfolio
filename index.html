@@ -461,6 +461,7 @@
         .skills-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            grid-auto-rows: 1fr; /* makes every card the same height */
             gap: 30px;
             margin: 50px 0;
         }
@@ -1447,7 +1448,7 @@
         
         <div class="hero-content">
             <h1>May Salama</h1>
-            <p>Full-Stack Developer & UX Designer</p>
+            <p>Health Tech & Clinical Research Professional</p>
             <a href="#about" class="cta-button">Let's Explore Together!</a>
         </div>
         
@@ -1466,12 +1467,13 @@
         <h2>About Me</h2>
         <div class="about-content">
             <div class="about-text">
-                <p style="font-size: 1.2rem; line-height: 1.8; color: #555; margin-bottom: 25px;">
-                    Hi! I'm a full-stack developer and designer who's found my sweet spot at the intersection of healthcare, technology, and human experience. I thrive on making complex tech actually work for real people. Whether that's facilitating user research for medical devices, building HIPAA compliant applications, redesigning digital experiences for users, or running a design business- I love the challenge of turning complicated problems into intuitive solutions. What gets me excited? Taking something incredibly complex, whether it's a wearable prototype, an immersive clinical tool, or a tangled user workflow, and making it feel natural. I believe the best healthcare technology shouldn't just be functional; it should be intuitive, accessible, and maybe even a little fun to use. Because when tech works seamlessly, people can focus on what really matters: their health, their research, and their lives.
-                </p>
-                <p style="font-size: 1.1rem; line-height: 1.8; color: #666;">
-                    I bring 6+ years of design expertise, full-stack development skills, and a genuine love for solving problems that actually impact people. Let's build something that makes a difference. 
-                </p>
+<p style="font-size: 1.2rem; line-height: 1.8; color: #555; margin-bottom: 25px;">
+    Hi, I’m May! I’m a health technology and clinical research professional who lives somewhere between the lab and the codebase, and honestly, I think that’s the best place to be. I run studies with protocol-level rigor, and then I build the tools, automation, and prototypes that make that work faster, more accurate, and more accessible. Most people pick a lane. I like the intersection, because that’s where the most interesting problems are hiding.
+</p>
+
+<p style="font-size: 1.1rem; line-height: 1.8; color: #666;">
+    At Exponent, I coordinate 8+ studies at once and have run 300+ participant sessions, and I’m the person who sees a messy dataset and says, “I can write a script for that.” Before that, I led a 10-person team building a VR head-injury assessment for Meta Quest alongside healthcare specialists. I believe the best health technology is intuitive, accessible, and maybe even a little fun, because when the tech disappears into the background, people can focus on what matters: their health, their research, and their lives. Let’s build something that makes a difference.
+</p>
             </div>
             
             <div class="about-image-container">
@@ -1497,28 +1499,28 @@
             <div class="yuyu skills-presenter" style="position: absolute; top: -80px; left: 20px; z-index: 1;">
                 <img src="yuyu6.png" alt="Yuyu Presenter" style="width: 90px; height: 90px;">
                 <div class="speech-bubble" style="top: -80px; left: 30px; white-space: normal; max-width: 200px; z-index: 10;">
-                    As you can see, she's got superpowers!<br>Full-stack AND design? 🦸‍♀️
+                    She runs the studies AND builds the tools?<br>Superpowers confirmed. 🦸‍♀️
                 </div>
             </div>
             
             <div class="skill-card">
-                <h3 style="color: #B87F39; margin-bottom: 15px;">Programming & Development</h3>
-                <p style="line-height: 1.6;">Java, Python, HTML/CSS, JavaScript, MySQL, Git/GitHub</p>
+    <h3 style="color: #B87F39; margin-bottom: 15px;">Clinical Research</h3>
+    <p style="line-height: 1.6;">Participant screening and coordination, informed consent, IRB-approved protocols, GCP, HIPAA, REDCap, TrialKit</p>
             </div>
-            
+
             <div class="skill-card">
-                <h3 style="color: #B87F39; margin-bottom: 15px;">Design & Prototyping</h3>
-                <p style="line-height: 1.6;">Adobe Creative Suite (Illustrator, Photoshop, InDesign), Figma</p>
+                <h3 style="color: #B87F39; margin-bottom: 15px;">Data & Automation</h3>
+                <p style="line-height: 1.6;">Python, Excel, Google Sheets, dashboards, data validation, quality assurance, de-identification</p>
             </div>
-            
+
             <div class="skill-card">
-                <h3 style="color: #B87F39; margin-bottom: 15px;">Tools & Platforms</h3>
-                <p style="line-height: 1.6;">Microsoft Office Suite, Google Workspace, Windows, iOS</p>
+                <h3 style="color: #B87F39; margin-bottom: 15px;">Health Tech & Development</h3>
+                <p style="line-height: 1.6;">HTML/CSS, JavaScript, React, SQL, Git/GitHub, UI/UX design (Figma), Accessibility (WCAG 2.1)</p>
             </div>
-            
+
             <div class="skill-card">
-                <h3 style="color: #B87F39; margin-bottom: 15px;">Specializations</h3>
-                <p style="line-height: 1.6;">Full-stack development, UI/UX design, user research, database design, accessibility compliance (WCAG 2.1)</p>
+                <h3 style="color: #B87F39; margin-bottom: 15px;">AI & XR</h3>
+                <p style="line-height: 1.6;">AI-assisted development (Gemini, Cursor, Figma AI), prompt engineering, Unity on Meta Quest, VR/AR/MR platform evaluation</p>
             </div>
 
             <div class="skill-card">
@@ -1541,13 +1543,17 @@
                 <div class="duration">December 2025 - Present</div>
             </div>
             <ul class="bullet-points">
-                <li>Facilitate user research sessions with participants testing wearable prototype devices, ensuring smooth study execution and gathering valuable product development insights</li>
-                <li>Conduct one-on-one interactions with study participants, providing clear instruction on prototype device interaction while following structured research protocols</li>
-                <li>Collect and document participant demographic information, measurements, and behavioral observations with meticulous attention to detail</li>
-                <li>Take comprehensive notes on errors, issues, and protocol-specific findings to support product development and research objectives</li>
-                <li>Troubleshoot device issues during live sessions and coordinate with technical teams to resolve complex problems</li>
-                <li>Maintain strict confidentiality and adhere to organizational research standards while managing sensitive participant data</li>
-                <li>Provide clear, concise summaries of research findings to support cross-functional collaboration between research and development teams</li>
+                <li>Coordinate and moderate research sessions in person and remotely, supporting 8+ concurrent studies and 300+ participant sessions across technology-focused research projects</li>
+                <li>Screen participants against study protocols and inclusion/exclusion criteria, walk them through informed consent under IRB-approved protocols, and keep participant records accurate and complete</li>
+                <li>Collect and document study measurements and observations using standardized procedures, keeping results consistent across participants and visits</li>
+                <li>Monitor participants through multi-month studies by tracking compliance and incoming data; reach out when data is missing or participation drops, troubleshoot technical issues, and coordinate follow-ups, equipment returns, and withdrawals</li>
+                <li>Run structured sessions at set intervals, documenting participant feedback and any issues that come up, and escalating concerns according to protocol</li>
+                <li>Process large batches of incoming research files from multiple sources, sometimes thousands at a time, and organize them to each project’s naming, structure, and delivery requirements</li>
+                <li>Wrote Python scripts (with AI-assisted coding) that sort and rename files, flag mislabeled files, and catch files containing names in place of participant IDs, cutting manual review from days to a few hours; manually investigate every flagged exception and de-identify data before client delivery</li>
+                <li>Built Excel and Google Sheets dashboards from scratch using formulas and lookups that pull from multiple sources, automatically flagging low compliance and missing submissions, tracking study timelines, and generating follow-up lists so teams know who to contact next</li>
+                <li>Work in secure, restricted-access environments, following strict confidentiality and data-handling requirements</li>
+                <li>Receive, inspect, configure, test, and troubleshoot research equipment; prepare participant kits, coordinate shipments and returns across active projects, and document replacement decisions</li>
+                <li>Develop workflows for new projects when procedures aren’t yet documented, train new teammates, and document setup processes, reducing setup time</li>
             </ul>
         </div>
 
@@ -1555,24 +1561,23 @@
             <div class="experience-header">
                 <div>
                     <div class="job-title">AI Team Lead & Digital Health Research Coordinator</div>
-                    <div class="company">American Pain Association, Philadelphia, PA</div>
+                    <div class="company">American Pain Association, Bala Cynwyd, PA</div>
                 </div>
                 <div class="duration">August 2025 - December 2025</div>
             </div>
             <ul class="bullet-points">
-                <li>Lead and manage AI team while developing and implementing AI-integrated applications in direct collaboration with healthcare specialists for medical research solutions and emerging rehabilitation technologies</li>
-                <li>Conduct comprehensive research on virtual reality, augmented reality, and mixed reality platforms for clinical applications, evaluating their effectiveness for neurological and orthopedic conditions</li>
-                <li>Coordinate AI project initiatives, guide technical implementation strategies, and oversee the integration of artificial intelligence solutions across research programs</li>
-                <li>Perform full-stack development from UI/UX design in Figma to front-end and back-end implementation using HTML, CSS, and JavaScript</li>
-                <li>Serve as sole administrator for organizational websites and platforms, managing WordPress sites hosted on GoDaddy infrastructure</li>
-                <li>Manage critical data workflows including patient information systems, research documentation, and compliance tracking systems</li>
-                <li>Develop frameworks for translating VR/AR performance data into standardized clinical documentation for patient care and insurance compliance</li>
-                <li>Utilize advanced AI tools including Google Gemini and Cursor for enhanced development efficiency and medical research support</li>
-                <li>Integrate Google Drive systems for seamless research documentation and collaborative workflows with medical professionals</li>
-                <li>Bridge the gap between emerging immersive technologies and practical clinical implementation, ensuring innovative therapeutic tools can be effectively integrated into evidence-based medical practice</li>
+                <li>Led a 10-person AI and development team building a Unity-based VR head-injury assessment for Meta Quest, measuring balance, coordination, eye movement, and cognitive performance in direct collaboration with healthcare specialists</li>
+                <li>Owned the project end to end: scoped and assigned tasks, served as liaison between the technical and medical teams, coordinated patient appointments, and ran daily operations as the team’s point of contact</li>
+                <li>Researched VR, AR, and mixed reality platforms for clinical applications, including their effectiveness for neurological and orthopedic conditions, and recommended Unity on Meta Quest; the recommendation was adopted and shaped the project roadmap</li>
+                <li>Designed the UI/UX in Figma and built front-end components in React, JavaScript, and HTML/CSS</li>
+                <li>Used AI tools (Google Gemini, Cursor, and Figma AI) to deliver a working prototype in 4 months versus an estimated 6+</li>
+                <li>Developed frameworks for translating VR/AR performance data into standardized clinical documentation for patient care and insurance compliance</li>
+                <li>Managed data workflows spanning patient information systems, research documentation, and compliance tracking, and set up Google Drive systems so the team could collaborate smoothly with medical professionals</li>
+                <li>Served as sole administrator for the organization’s websites and platforms (WordPress sites hosted on GoDaddy), maintaining them to WCAG 2.1 standards</li>
+                <li>Bridged emerging immersive technology and practical clinical implementation so new therapeutic tools could fit into evidence-based medical practice</li>
             </ul>
         </div>
-        
+
         <div class="experience-item">
             <div class="experience-header">
                 <div>
@@ -1582,12 +1587,11 @@
                 <div class="duration">August 2024 - May 2025</div>
             </div>
             <ul class="bullet-points">
-                <li>Led cross-functional collaboration across IT, Design, and Game Development teams for major film festival initiative</li>
-                <li>Conducted comprehensive mobile application development research and created detailed concept designs for ticketing system integration</li>
-                <li>Maintained website functionality and resolved critical technical issues while ensuring 99% uptime during festival season</li>
-                <li>Spearheaded game development project with development partner, delivering innovative product that attracted interest from 3+ corporate sponsors</li>
-                <li>Implemented rapid solutions for complex technical challenges, including modifications to 5,000+ lines of existing codebase</li>
-                <li>Created engaging social media content and marketing materials, increasing festival social engagement by 40%</li>
+                <li>Led cross-functional collaboration across IT, Design, and Game Development teams on a major festival initiative</li>
+                <li>Spearheaded a community engagement game with a development partner, built in HTML/CSS and JavaScript to WCAG 2.1 standards, contributing 5,000+ lines of code; the project attracted 20+ corporate sponsors and $15K in funding</li>
+                <li>Researched mobile application development and created concept designs for the festival’s ticketing system, then coordinated and implemented mobile ticketing through Eventive for 2,000+ expected attendees</li>
+                <li>Maintained the festival website and resolved technical issues quickly during the busiest weeks, keeping it at 99% uptime during festival season <strong>[CONFIRM]</strong></li>
+                <li>Created stories, posts, reels, and ads for the festival’s Instagram and Facebook, growing engagement 40% during the festival season</li>
             </ul>
         </div>
 
@@ -1600,12 +1604,12 @@
                 <div class="duration">January 2019 - Present</div>
             </div>
             <ul class="bullet-points">
-                <li>Built and maintained creative design business serving 25+ clients across 6 years with 100% client retention rate</li>
-                <li>Translated complex client requirements into innovative design concepts aligned with brand identity and business objectives</li>
-                <li>Mastered Adobe Creative Suite (Illustrator, Photoshop, InDesign) to deliver high-quality designs from concept to final production</li>
-                <li>Managed concurrent projects with tight deadlines while maintaining consistent quality standards and client satisfaction</li>
-                <li>Expanded service offerings by continuously learning new design trends, tools, and techniques, increasing revenue by 60% year-over-year</li>
-                <li>Developed strong client communication and project management skills through direct client consultation and collaboration</li>
+                <li>Built and run an independent design business serving 25+ clients with 100% client retention <strong>[CONFIRM]</strong></li>
+                <li>Translate client requirements into design concepts that fit each brand’s identity and goals, from website portfolios and social media graphics to business cards, invitations, flyers, and print ads</li>
+                <li>Deliver polished work from concept to final production using Adobe Creative Suite (Illustrator, Photoshop, InDesign)</li>
+                <li>Manage multiple projects at once under tight deadlines while keeping quality and client communication consistent</li>
+                <li>Grew the business by continually learning new design trends and tools, increasing revenue 60% year over year <strong>[CONFIRM]</strong></li>
+                <li>Sharpened my client consultation and project management skills through direct collaboration with every client</li>
             </ul>
         </div>
     </section>
